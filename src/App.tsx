@@ -237,7 +237,7 @@ export default function App() {
             activeTab === 'dashboard'
               ? 'border-[#551465] text-[#551465]'
               : 'border-transparent text-gray-500 hover:text-gray-800'
-          }}
+          }`}
         >
           <LayoutDashboard className="w-4 h-4" />
           <span>الإحصائيات</span>
@@ -249,7 +249,7 @@ export default function App() {
             activeTab === 'products'
               ? 'border-[#551465] text-[#551465]'
               : 'border-transparent text-gray-500 hover:text-gray-800'
-          }}
+          }`}
         >
           <Package className="w-4 h-4" />
           <span>المنتجات ({products.length})</span>
