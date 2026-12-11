@@ -354,10 +354,11 @@ export default function App() {
             {/* Products List */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {products.map((p) => (
-                <div
+              <div
                   key={p.id}
                   className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between gap-4"
-                  <div> className="flex items-center gap-3">
+                >
+                  <div className="flex items-center gap-3">
                     <img
                       src={p.imageUrl}
                       alt={p.name}
