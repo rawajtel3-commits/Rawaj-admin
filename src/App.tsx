@@ -233,11 +233,12 @@ export default function App() {
       <nav className="bg-white border-b px-6 flex gap-6 overflow-x-auto">
         <button
           onClick={() => setActiveTab('dashboard')}
-          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
-            activeTab === 'dashboard'
+      className={
+            "py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer " +
+            (activeTab === 'dashboard'
               ? 'border-[#551465] text-[#551465]'
-              : 'border-transparent text-gray-500 hover:text-gray-800'
-          }`}
+              : 'border-transparent text-gray-500 hover:text-gray-800')
+          }
         >
           <LayoutDashboard className="w-4 h-4" />
           <span>الإحصائيات</span>
@@ -245,11 +246,12 @@ export default function App() {
 
         <button
           onClick={() => setActiveTab('products')}
-          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
-            activeTab === 'products'
+          className={
+            "py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer " +
+            (activeTab === 'products'
               ? 'border-[#551465] text-[#551465]'
-              : 'border-transparent text-gray-500 hover:text-gray-800'
-          }`}
+              : 'border-transparent text-gray-500 hover:text-gray-800')
+          }
         >
           <Package className="w-4 h-4" />
           <span>المنتجات ({products.length})</span>
@@ -257,11 +259,12 @@ export default function App() {
 
         <button
           onClick={() => setActiveTab('orders')}
-          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
-            activeTab === 'orders'
+          className={
+            "py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer " +
+            (activeTab === 'orders'
               ? 'border-[#551465] text-[#551465]'
-              : 'border-transparent text-gray-500 hover:text-gray-800'
-          }}
+              : 'border-transparent text-gray-500 hover:text-gray-800')
+          }
         >
           <ShoppingBag className="w-4 h-4" />
           <span>الطلبات ({orders.length})</span>
@@ -316,10 +319,9 @@ export default function App() {
                   value={newPrice}
                   onChange={(e) => setNewPrice(e.target.value)}
                   className="px-4 py-2.5 rounded-xl border border-gray-300 focus:border-[#551465] focus:outline-none"
-                />
-                <input
+                /> <input
                   type="text"
-                 placeholder="القسم (مثال: إلكترونيات، عطور)"
+                  placeholder="القسم (مثال: إلكترونيات، عطور)"
                   value={newCategory}
                   onChange={(e) => setNewCategory(e.target.value)}
                   className="px-4 py-2.5 rounded-xl border border-gray-300 focus:border-[#551465] focus:outline-none"
@@ -355,8 +357,7 @@ export default function App() {
                 <div
                   key={p.id}
                   className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between gap-4"
-                >
-                  <div className="flex items-center gap-3">
+                  <div> className="flex items-center gap-3">
                     <img
                       src={p.imageUrl}
                       alt={p.name}
@@ -401,7 +402,7 @@ export default function App() {
                       <span className="text-xs px-2.5 py-0.5 rounded-full bg-purple-100 text-[#551465] font-bold">
                         {order.phone}
                       </span>
-                    </div>
+                    </div>  
                     {order.address && (
                       <p className="text-sm text-gray-500 mt-1">العنوان: {order.address}</p>
                     )}
@@ -409,30 +410,32 @@ export default function App() {
                       الإجمالي: {order.total}
                     </p>
                   </div>
-<div className="flex items-center gap-2">
-                   <button
-                     onClick={() => handleUpdateOrderStatus(order.id, 'completed')}
-                     className={"px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " + (
-                       order.status === 'completed'
-                         ? 'bg-emerald-600 text-white'
-                         : 'bg-gray-100 text-gray-700 hover:bg-emerald-50'
-                     )}
-                   >
-                     <CheckCircle className="w-4 h-4" />
-                     <span>مكتمل</span>
-                   </button>
-                   <button
-                     onClick={() => handleUpdateOrderStatus(order.id, 'pending')}
-                     className={"px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " + (
-                       order.status !== 'completed'
-                         ? 'bg-amber-500 text-white'
-                         : 'bg-gray-100 text-gray-700 hover:bg-amber-50'
-                     )}
-                   >
-                     <Clock className="w-4 h-4" />
-                     <span>قيد التنفيذ</span>
-                   </button>
-                 </div>
+                  <div className="flex items-center gap-2">
+                    <button
+                      onClick={() => handleUpdateOrderStatus(order.id, 'completed')}
+                      className={
+                        "px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " +
+                        (order.status === 'completed'
+                          ? 'bg-emerald-600 text-white'
+                          : 'bg-gray-100 text-gray-700 hover:bg-emerald-50')
+                      }
+                    >
+                      <CheckCircle className="w-4 h-4" />
+                      <span>مكتمل</span>
+                    </button>
+                    <button
+                      onClick={() => handleUpdateOrderStatus(order.id, 'pending')}
+                      className={
+                        "px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " +
+                        (order.status !== 'completed'
+                          ? 'bg-amber-500 text-white'
+                          : 'bg-gray-100 text-gray-700 hover:bg-amber-50')
+                      }
+                    >
+                      <Clock className="w-4 h-4" />
+                      <span>قيد التنفيذ</span>
+                    </button>
+                  </div>
                 </div>
               ))
             )}
