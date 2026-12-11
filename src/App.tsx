@@ -351,7 +351,7 @@ export default function App() {
               </button>
             </form>
 
-            {/* قائمة المنتجات */}
+            {/* Products List */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {products.map((p) => (
                 <div
