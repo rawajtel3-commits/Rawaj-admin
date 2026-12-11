@@ -233,7 +233,7 @@ export default function App() {
       <nav className="bg-white border-b px-6 flex gap-6 overflow-x-auto">
         <button
           onClick={() => setActiveTab('dashboard')}
-          className={py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
+          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
             activeTab === 'dashboard'
               ? 'border-[#551465] text-[#551465]'
               : 'border-transparent text-gray-500 hover:text-gray-800'
@@ -245,7 +245,7 @@ export default function App() {
 
         <button
           onClick={() => setActiveTab('products')}
-          className={py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
+          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
             activeTab === 'products'
               ? 'border-[#551465] text-[#551465]'
               : 'border-transparent text-gray-500 hover:text-gray-800'
@@ -257,7 +257,7 @@ export default function App() {
 
         <button
           onClick={() => setActiveTab('orders')}
-          className={py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
+          className={`py-3.5 font-bold text-sm flex items-center gap-2 border-b-2 transition cursor-pointer ${
             activeTab === 'orders'
               ? 'border-[#551465] text-[#551465]'
               : 'border-transparent text-gray-500 hover:text-gray-800'
