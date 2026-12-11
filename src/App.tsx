@@ -409,30 +409,30 @@ export default function App() {
                       الإجمالي: {order.total}
                     </p>
                   </div>
-          <div className="flex items-center gap-2">
-                      <button
-                        onClick={() => handleUpdateOrderStatus(order.id, 'completed')}
-                        className={px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer ${
-                          order.status === 'completed'
-                            ? 'bg-emerald-600 text-white'
-                            : 'bg-gray-100 text-gray-700 hover:bg-emerald-50'
-                        }}
-                      >
-                        <CheckCircle className="w-4 h-4" />
-                        <span>مكتمل</span>
-                      </button>
-                      <button
-                        onClick={() => handleUpdateOrderStatus(order.id, 'pending')}
-                        className={px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer ${
-                          order.status !== 'completed'
-                            ? 'bg-amber-500 text-white'
-                            : 'bg-gray-100 text-gray-700 hover:bg-amber-50'
-                        }}
-                      >
-                        <Clock className="w-4 h-4" />
-                        <span>قيد التنفيذ</span>
-                      </button>
-                    </div>
+<div className="flex items-center gap-2">
+                   <button
+                     onClick={() => handleUpdateOrderStatus(order.id, 'completed')}
+                     className={"px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " + (
+                       order.status === 'completed'
+                         ? 'bg-emerald-600 text-white'
+                         : 'bg-gray-100 text-gray-700 hover:bg-emerald-50'
+                     )}
+                   >
+                     <CheckCircle className="w-4 h-4" />
+                     <span>مكتمل</span>
+                   </button>
+                   <button
+                     onClick={() => handleUpdateOrderStatus(order.id, 'pending')}
+                     className={"px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 cursor-pointer " + (
+                       order.status !== 'completed'
+                         ? 'bg-amber-500 text-white'
+                         : 'bg-gray-100 text-gray-700 hover:bg-amber-50'
+                     )}
+                   >
+                     <Clock className="w-4 h-4" />
+                     <span>قيد التنفيذ</span>
+                   </button>
+                 </div>
                 </div>
               ))
             )}
